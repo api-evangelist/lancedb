@@ -95,21 +95,35 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Lancedb Agentic Access](https://apis.io/agentic-access/lancedb/lancedb-agentic-access/)
+- [LanceDB Agentic Access](https://apis.io/agentic-access/lancedb/lancedb-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (17)
 
 The data models the API reads and writes.
 
+- [AlterTableBackfillColumnsRequest](https://apis.io/schemas/lancedb/lancedb-alter-table-backfill-columns-request/)
+- [AlterTransactionRequest](https://apis.io/schemas/lancedb/lancedb-alter-transaction-request/)
+- [AnalyzeTableQueryPlanRequest](https://apis.io/schemas/lancedb/lancedb-analyze-table-query-plan-request/)
+- [CreateMaterializedViewRequest](https://apis.io/schemas/lancedb/lancedb-create-materialized-view-request/)
+- [CreateNamespaceRequest](https://apis.io/schemas/lancedb/lancedb-create-namespace-request/)
+- [CreateTableIndexRequest](https://apis.io/schemas/lancedb/lancedb-create-table-index-request/)
+- [CreateTableVersionRequest](https://apis.io/schemas/lancedb/lancedb-create-table-version-request/)
+- [DescribeNamespaceRequest](https://apis.io/schemas/lancedb/lancedb-describe-namespace-request/)
+- [DescribeTableRequest](https://apis.io/schemas/lancedb/lancedb-describe-table-request/)
+- [DescribeTransactionRequest](https://apis.io/schemas/lancedb/lancedb-describe-transaction-request/)
+- [DropNamespaceRequest](https://apis.io/schemas/lancedb/lancedb-drop-namespace-request/)
 - [Lance Namespace](https://apis.io/schemas/lancedb/lancedb-namespace/)
+- [NamespaceExistsRequest](https://apis.io/schemas/lancedb/lancedb-namespace-exists-request/)
 - [LanceDB Query Request](https://apis.io/schemas/lancedb/lancedb-query/)
+- [QueryTableRequest](https://apis.io/schemas/lancedb/lancedb-query-table-request/)
+- [RefreshMaterializedViewRequest](https://apis.io/schemas/lancedb/lancedb-refresh-materialized-view-request/)
 - [LanceDB Table](https://apis.io/schemas/lancedb/lancedb-table/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Lancedb Table Structure](https://apis.io/json-structure/lancedb/lancedb-table-structure/)
+- [LanceDB Table Structure](https://apis.io/json-structure/lancedb/lancedb-table-structure/)
 
 #### JSON-LD (1)
 
@@ -127,11 +141,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Lancedb Create Table Example](https://apis.io/examples/lancedb/lancedb-create-table-example/)
-- [Lancedb Create Tag Example](https://apis.io/examples/lancedb/lancedb-create-tag-example/)
-- [Lancedb Create Vector Index Example](https://apis.io/examples/lancedb/lancedb-create-vector-index-example/)
-- [Lancedb Hybrid Query Example](https://apis.io/examples/lancedb/lancedb-hybrid-query-example/)
-- [Lancedb Merge Insert Example](https://apis.io/examples/lancedb/lancedb-merge-insert-example/)
+- [LanceDB Create Table Example](https://apis.io/examples/lancedb/lancedb-create-table-example/)
+- [LanceDB Create Tag Example](https://apis.io/examples/lancedb/lancedb-create-tag-example/)
+- [LanceDB Create Vector Index Example](https://apis.io/examples/lancedb/lancedb-create-vector-index-example/)
+- [LanceDB Hybrid Query Example](https://apis.io/examples/lancedb/lancedb-hybrid-query-example/)
+- [LanceDB Merge Insert Example](https://apis.io/examples/lancedb/lancedb-merge-insert-example/)
 
 #### Collections (8)
 
@@ -146,6 +160,15 @@ Postman and Open Collection request collections.
 - [Lance Namespace Specification Data Tag API](https://apis.io/collections/lancedb/open-lancedb-tag-api/)
 - [Lance Namespace Specification Data Transaction API](https://apis.io/collections/lancedb/open-lancedb-transaction-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [LanceDB Materializedview Api Phrasing Overlay](https://apis.io/overlays/lancedb/lancedb-materializedview-api-phrasing-overlay/)
+- [LanceDB Namespace Api Phrasing Overlay](https://apis.io/overlays/lancedb/lancedb-namespace-api-phrasing-overlay/)
+- [LanceDB Table Api Phrasing Overlay](https://apis.io/overlays/lancedb/lancedb-table-api-phrasing-overlay/)
+- [LanceDB Transaction Api Phrasing Overlay](https://apis.io/overlays/lancedb/lancedb-transaction-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -153,37 +176,38 @@ Spectral rulesets for the provider's contracts.
 - [LanceDB — jsonschema rules](https://apis.io/rules/lancedb/lancedb-jsonschema-spectral-rules/)
 - [LanceDB API Rules](https://apis.io/rules/lancedb/lancedb-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Lancedb Authentication](https://apis.io/security/lancedb/lancedb-authentication/)
-- [Lancedb Domain Security](https://apis.io/security/lancedb/lancedb-domain-security/)
-- [Lancedb Trust Center](https://apis.io/security/lancedb/lancedb-trust-center/)
+- [LanceDB Authentication](https://apis.io/security/lancedb/lancedb-authentication/)
+- [LanceDB Domain Security](https://apis.io/security/lancedb/lancedb-domain-security/)
+- [LanceDB Trust Center](https://apis.io/security/lancedb/lancedb-trust-center/)
+- [LanceDB Vulnerability Disclosure](https://apis.io/security/lancedb/lancedb-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Lancedb Scopes](https://apis.io/scopes/lancedb/lancedb-scopes/)
+- [LanceDB Scopes](https://apis.io/scopes/lancedb/lancedb-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Lancedb Plans Pricing](https://apis.io/plans/lancedb/lancedb-plans-pricing/)
+- [LanceDB Plans Pricing](https://apis.io/plans/lancedb/lancedb-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Lancedb Rate Limits](https://apis.io/rate-limits/lancedb/lancedb-rate-limits/)
+- [LanceDB Rate Limits](https://apis.io/rate-limits/lancedb/lancedb-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Lancedb Finops](https://apis.io/finops/lancedb/lancedb-finops/)
+- [LanceDB Finops](https://apis.io/finops/lancedb/lancedb-finops/)
 
 ## Where to find this API
 
@@ -191,22 +215,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://lancedb.com/)
 - [Documentation](https://docs.lancedb.com/)
+- [Getting started](https://docs.lancedb.com/enterprise/v1-16-1/quickstart)
+- [API reference](https://docs.lancedb.com/enterprise/v1-16-1/api-reference/rest)
 - [Blog](https://lancedb.com/blog)
+- [Security](https://trust.lancedb.com)
+- [Compliance](https://trust.lancedb.com/)
 
 ## API Evangelist rating
 
-**Kin Score 41.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 50.7 |
+| Contract quality | 59.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 15.8 |
+| Access clarity | 19.1 |
 
-**Agent readiness 24.1** — agent-aware
+**Agent readiness 35.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -216,13 +244,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -231,8 +259,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.1** — AI & Biometrics
+**Regulatory alignment 23.6** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lancedb/](https://apis.io/providers/lancedb/).
 
