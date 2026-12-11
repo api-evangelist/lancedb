@@ -72,7 +72,7 @@ LanceDB is the AI-Native multimodal lakehouse built on the open-source Lance col
 
 Everything profiled for LanceDB is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lancedb/](https://apis.io/providers/lancedb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (14)
 
 - [LanceDB Enterprise](https://apis.io/apis/lancedb/enterprise/) — Distributed, multi-tenant multimodal lakehouse. Adds curation and deduplication, Python UDF feature engineering, materialized views, GPU-accelerated index…
 - [Lance Format](https://apis.io/apis/lancedb/lance-format/) — Apache 2.0 open lakehouse format for multimodal AI. Columnar Parquet replacement offering 100x faster random access, zero-copy reads, vector indexes, and…
@@ -86,6 +86,8 @@ Everything profiled for LanceDB is published on APIs.io rather than in this repo
 - [LanceDB Namespace API](https://apis.io/apis/lancedb/lancedb-namespace-api/) — Operations that are related to a namespace
 - [LanceDB Table API](https://apis.io/apis/lancedb/lancedb-table-api/) — Operations that are related to a table
 - [LanceDB Transaction API](https://apis.io/apis/lancedb/lancedb-transaction-api/) — Operations that are related to a transaction
+- [LanceDB Data API](https://apis.io/apis/lancedb/lancedb-data-api/) — The Data API from LanceDB, for data.
+- [LanceDB Tables API](https://apis.io/apis/lancedb/lancedb-tables-api/) — The Tables API from LanceDB, for tables.
 
 ### Published properties
 
